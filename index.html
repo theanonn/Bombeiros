@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Informativo - Corpo de Bombeiros</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #7a0000, #c40000);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    font-size: 26px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.6);
+}
+
+nav {
+    background: black;
+    text-align: center;
+    padding: 10px;
+}
+
+nav button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: red;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: white;
+    color: black;
+}
+
+section {
+    display: none;
+    padding: 30px;
+}
+
+.active {
+    display: block;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🚒 Corpo de Bombeiros - Portal Informativo 🚒
+</header>
+
+<nav>
+<button onclick="mostrar('sobre')">Sobre</button>
+<button onclick="mostrar('servicos')">Serviços</button>
+<button onclick="mostrar('prevencao')">Prevenção</button>
+<button onclick="mostrar('emergencia')">Emergência</button>
+</nav>
+
+<section id="sobre" class="active">
+<h2>Quem Somos</h2>
+<p>O Corpo de Bombeiros atua na prevenção e combate a incêndios, salvamentos, resgates e atendimento pré-hospitalar.</p>
+<p>Missão: Proteger vidas, patrimônios e o meio ambiente.</p>
+</section>
+
+<section id="servicos">
+<h2>Serviços Prestados</h2>
+<ul>
+<li>Combate a incêndios urbanos e florestais</li>
+<li>Resgate veicular</li>
+<li>Atendimento pré-hospitalar</li>
+<li>Vistorias técnicas</li>
+<li>Emissão de certificado de conformidade</li>
+</ul>
+</section>
+
+<section id="prevencao">
+<h2>Dicas de Prevenção</h2>
+<ul>
+<li>Não sobrecarregue tomadas</li>
+<li>Mantenha extintores dentro da validade</li>
+<li>Tenha rotas de fuga planejadas</li>
+<li>Ensine crianças sobre riscos de fogo</li>
+</ul>
+</section>
+
+<section id="emergencia">
+<h2>Emergência</h2>
+<p>📞 Em caso de emergência, ligue <strong>193</strong>.</p>
+<p>O atendimento é gratuito e funciona 24 horas.</p>
+</section>
+
+<footer>
+© 2026 - Site Demonstrativo Educacional
+</footer>
+
+<script>
+function mostrar(secao) {
+    let secoes = document.querySelectorAll("section");
+    secoes.forEach(s => s.classList.remove("active"));
+    document.getElementById(secao).classList.add("active");
+}
+</script>
+
+</body>
+</html>
